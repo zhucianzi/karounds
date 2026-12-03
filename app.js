@@ -75,7 +75,7 @@ function createFilters(id, key, values) {
   if (button) toggleFilter(key, button.dataset.value);
  });
 }
-createFilters('nationFilters','nation',['德国','英国','苏联','美国','日本','中国','意大利','法国','波兰','芬兰','澳新军团']);
+createFilters('nationFilters','nation',['德国','英国','苏联','美国','日本','中国','意大利','法国','芬兰']);
 createFilters('costFilters','cost',[0,1,2,3,4,5,6,7]);
 createFilters('typeFilters','type',['步兵','炮兵','坦克','轰炸机','战斗机','指令','反制']);
 createFilters('rarityFilters','rarity',['铁','铜','银','金']);
