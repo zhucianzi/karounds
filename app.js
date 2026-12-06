@@ -12,6 +12,16 @@ const officialIcons = {...window.OFFICIAL_ICONS, ...window.NATION_ICONS};
 const rarityNames = {金:'精英',银:'特殊',铜:'限定',铁:'基础'};
 const rarityClasses = {金:'gold',银:'silver',铜:'bronze',铁:'iron'};
 const rarityOrder = {金:4,银:3,铜:2,铁:1};
+const typeLabels = {舰船:'海军'};
+const typeIcons = {
+ 舰船: `<svg class="control-icon" viewBox="0 0 512 512" aria-hidden="true">
+  <filter id="warship-filter-tint">
+   <feFlood flood-color="currentColor"/>
+   <feComposite in2="SourceAlpha" operator="in"/>
+  </filter>
+  <image href="ui/warship-filter.png" width="512" height="512" filter="url(#warship-filter-tint)"/>
+ </svg>`
+};
 const expansionIcons = {
  '基础':'Base.svg', '澳新风暴':'OceaniaStorm.svg', '国土阵线':'Homefront.svg',
  '海战':'NavalWarfare.svg', '血与铁':'BloodAndIron.svg', '秘密行动':'CovertOps.svg',
@@ -66,8 +76,9 @@ function createFilters(id, key, values) {
   let label = value;
   if (key === 'cost') label = value === '7' ? '7K 及以上' : value + 'K';
   if (key === 'rarity') label = value + '卡 · ' + rarityNames[value];
+  if (key === 'type') label = typeLabels[value] || value;
   const attributes = iconChoice ? 'role="checkbox" aria-checked="false"' : 'aria-pressed="false"';
-  const icon = key === 'cost' ? kreditIcon(value) : officialIcons[value] || '';
+  const icon = key === 'cost' ? kreditIcon(value) : (key === 'type' && typeIcons[value]) || officialIcons[value] || '';
   return `<button class="pill" data-key="${key}" data-value="${esc(value)}" ${attributes} aria-label="${esc(label)}" title="${esc(label)}">${icon}<span class="control-label">${esc(label)}</span></button>`;
  }).join('');
  $(id).addEventListener('click', event => {
@@ -77,7 +88,7 @@ function createFilters(id, key, values) {
 }
 createFilters('nationFilters','nation',['德国','英国','苏联','美国','日本','中国','意大利','法国','芬兰']);
 createFilters('costFilters','cost',[0,1,2,3,4,5,6,7]);
-createFilters('typeFilters','type',['步兵','炮兵','坦克','轰炸机','战斗机','指令','反制']);
+createFilters('typeFilters','type',['步兵','炮兵','坦克','轰炸机','战斗机','舰船','指令','反制']);
 createFilters('rarityFilters','rarity',['铁','铜','银','金']);
 createFilters('roleFilters','role',['曲线','对策']);
 const expansionPicker = $('expansionPicker');
@@ -132,7 +143,15 @@ function render(){
  $('expansionSelection').textContent=state.expansion || '全部拓展包';
  $('expansionSelectedIcon').setAttribute('src','ui/expansions/'+(expansionIcons[state.expansion] || 'All.svg'));
  const tags=[];
- for(const key of ['nation','cost','type','rarity','role','expansion'])for(const value of selections(state[key]))tags.push({key,value,label:key==='cost'?'花费：'+(value==='7'?'7+':value):key==='rarity'?value+'卡':value});
+ for (const key of ['nation','cost','type','rarity','role','expansion']) {
+  for (const value of selections(state[key])) {
+   let label = value;
+   if (key === 'cost') label = '花费：' + (value === '7' ? '7+' : value);
+   if (key === 'rarity') label = value + '卡';
+   if (key === 'type') label = typeLabels[value] || value;
+   tags.push({key, value, label});
+  }
+ }
  if(state.spawnables)tags.push({key:'spawnables',value:'yes',label:spawnablesLabel});
  if(state.query)tags.push({key:'query',value:state.query,label:state.query});
  $('activeFilters').innerHTML=tags.map(t=>`<button class="filter-tag" data-remove-key="${t.key}" data-remove-value="${esc(t.value)}" aria-label="移除筛选：${esc(t.label)}">${esc(t.label)}</button>`).join('');
@@ -140,6 +159,11 @@ function render(){
  window.scrollReveal?.refresh();
 }
 function reset(){setSpawnables(false);Object.assign(state,{nation:'',cost:'',type:'',rarity:'',role:'',expansion:'',query:'',sort:'cost-asc'});$('search').value='';$('sort').value='cost-asc';render();}
+function formatRule(rule) {
+ const text = esc(rule.text);
+ if (rule.kind !== 'effect' || !/抉[择擇][:：]/u.test(text)) return text;
+ return text.replace(/抉[择擇][:：]|(?<=\s)或(?=\s)/gu, token => `<strong>${token}</strong>`);
+}
 function showDetail(id, keepTrail = false) {
  const card = detailCards.get(id);
  if (!card) return;
@@ -148,7 +172,7 @@ function showDetail(id, keepTrail = false) {
  $('detailNation').textContent = card.nation;
  $('detailName').textContent = card.name;
  const rules = card.rules || [];
- $('detailSub').innerHTML = rules.map(rule => `<p class="rule-${rule.kind === 'keywords' ? 'keywords' : 'effect'}">${esc(rule.text)}</p>`).join('');
+ $('detailSub').innerHTML = rules.map(rule => `<p class="rule-${rule.kind === 'keywords' ? 'keywords' : 'effect'}">${formatRule(rule)}</p>`).join('');
  $('detailSub').hidden = rules.length === 0;
  $('detailImage').innerHTML = `<div class="detail-card-art">${visual(card, false)}</div>`;
  const fields = [
@@ -158,6 +182,7 @@ function showDetail(id, keepTrail = false) {
   ['花费', card.costText]
  ];
  if (card.operationCost !== undefined) fields.push(['行动花费', `${card.operationCost}K`]);
+ if (card.durability !== undefined) fields.push(['耐久', card.durability]);
  if (card.role) fields.push(['脱手性', card.role]);
  const references = (card.references || []).map(ident => detailCards.get(ident));
  $('detailFields').innerHTML = fields.map(([label, value]) => `<li><strong>${esc(label)}</strong><span>${esc(value)}</span></li>`).join('') +
