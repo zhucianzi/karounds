@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "5dd1c2ecfe3d0531739160c6673f6c87abd31857c1fbe54f00c2e5e26efd3fa2",
+  "version": "1ba8a4d3e92ef947c8e60f74873ce6e96b65a128e36daa4cc82f93a323916387",
   "files": [
     {
       "path": "cards/card-001.webp",
@@ -114,8 +114,8 @@
     },
     {
       "path": "cards/card-023.webp",
-      "hash": "2004e6d9f36271df67e200014362cdb5b7a7b240a6699b763a7c674682976bc3",
-      "bytes": 2172370
+      "hash": "cc520f59cb9a574a3749aee3cc50d9e66c38f06542769cf6927671da7b48505b",
+      "bytes": 2530978
     },
     {
       "path": "cards/card-024.webp",
@@ -849,13 +849,13 @@
     },
     {
       "path": "cards/previews/card-023-360.webp",
-      "hash": "7d49580c07c517c8c0bce98fafe8ebc684e0c52c2e32635a7f9436ab68bad3b7",
-      "bytes": 50406
+      "hash": "3e5da5194af82695c632061068df7312cdfa079bfb91ebd8f89e170941544a22",
+      "bytes": 49744
     },
     {
       "path": "cards/previews/card-023-720.webp",
-      "hash": "360cdd36be178df1109feb11ec5ee4569969bae2ef979c6230b2e2174435b15e",
-      "bytes": 143398
+      "hash": "9c82189e2a59791ec342bb3659d584cb36feaac8e58b23afbb2f06172e90c769",
+      "bytes": 128924
     },
     {
       "path": "cards/previews/card-024-360.webp",
@@ -2208,6 +2208,16 @@
       "bytes": 111708
     },
     {
+      "path": "cards/previews/uid-000338-360.webp",
+      "hash": "f9cf17260963c668427d6fd0a90e0f0daa2da00739d7ba34f701b0e6c9e0b359",
+      "bytes": 48704
+    },
+    {
+      "path": "cards/previews/uid-000338-720.webp",
+      "hash": "29a34e5d34386cde3cbde70bd17a658da51579f543d6b51103edb3bc9a0442bb",
+      "bytes": 123386
+    },
+    {
       "path": "cards/previews/uid-000342-360.webp",
       "hash": "720ae0d991739fd59b1b3a7dc472888f66f4926252cb3d00fba0952b4bd4d0da",
       "bytes": 45600
@@ -2938,6 +2948,16 @@
       "bytes": 124832
     },
     {
+      "path": "cards/previews/uid-001430-360.webp",
+      "hash": "795d97b219760474213868da447c255b57b1240adcd44922cd53357219ccddd6",
+      "bytes": 60042
+    },
+    {
+      "path": "cards/previews/uid-001430-720.webp",
+      "hash": "926a4c25688772563a251eb799e47401c205e0fea5598a5f11b8a8d455b63cff",
+      "bytes": 184934
+    },
+    {
       "path": "cards/previews/uid-001446-360.webp",
       "hash": "27dae7b5a0209ec99111016f8a34a7937f4d336c34f79ae6d9be69fb23b79420",
       "bytes": 50166
@@ -3409,13 +3429,13 @@
     },
     {
       "path": "cards/previews/uid-002025-360.webp",
-      "hash": "edac4b1d50088b2019668b8a36fbb835070b7b9dec42d687d1185717c32d3bf4",
-      "bytes": 39792
+      "hash": "ad39e323fba5a7979f45173f3f11835e50b3992a62d484dd266bb9d2b89ab6c4",
+      "bytes": 40062
     },
     {
       "path": "cards/previews/uid-002025-720.webp",
-      "hash": "37dc9703b4ce95a21187dc719942082735a47ca9c0fd724fc915e7c83135d277",
-      "bytes": 111026
+      "hash": "effa49bd24299bd14cb134d9a211c56116f4569c48d8d62a1cdb6d3f6e80ae61",
+      "bytes": 111450
     },
     {
       "path": "cards/previews/uid-002035-360.webp",
@@ -3506,6 +3526,16 @@
       "path": "cards/previews/uid-002129-720.webp",
       "hash": "3562a3601f407503cc93161a0bf6d74716088918b135d267b460aee034dc9609",
       "bytes": 133618
+    },
+    {
+      "path": "cards/previews/uid-002131-360.webp",
+      "hash": "35bfb73c00133cbced8b15494968798d809ad76bf0ab960310bc0862dcd02cd9",
+      "bytes": 54560
+    },
+    {
+      "path": "cards/previews/uid-002131-720.webp",
+      "hash": "cb4c65eebe7c77d56932a6fc26f13a4b0d90fd34a1a826baec9402e91791eadc",
+      "bytes": 160686
     },
     {
       "path": "cards/previews/uid-002137-360.webp",
@@ -3776,6 +3806,16 @@
       "path": "cards/previews/uid-002482-720.webp",
       "hash": "6d687a4b730d4a9ec1bf7f55d8bfd5c76bdd17a74f8972d17833a92eeb6a52a8",
       "bytes": 120122
+    },
+    {
+      "path": "cards/previews/uid-002483-360.webp",
+      "hash": "a14e25095a3597df929a7024dbce143a8bb6d0145963f435b4c3914870fc9d10",
+      "bytes": 44180
+    },
+    {
+      "path": "cards/previews/uid-002483-720.webp",
+      "hash": "04466a42a1cc8f4cd84f5097ae382ffa583f2e2d3f11e320beca4c401930f2a6",
+      "bytes": 138522
     },
     {
       "path": "cards/previews/uid-002486-360.webp",
@@ -4109,13 +4149,13 @@
     },
     {
       "path": "cards/previews/uid-002721-360.webp",
-      "hash": "ff80571ac3a54e6288b14f7a308da5fd7f736ddc8f6d7f82c5040715e037cfba",
-      "bytes": 32446
+      "hash": "c4a265e10b0661ea21a021566e0ad37c30d9ca4bac91e240ef047a41d6095bd0",
+      "bytes": 32366
     },
     {
       "path": "cards/previews/uid-002721-720.webp",
-      "hash": "4dadedaa0c221285ad8588d6d1cbfd31e57883995b181968e8c6dd5bf34fd8ce",
-      "bytes": 89174
+      "hash": "a4b46a4e5e476d4f6ef000badbf5d7e77e375962a281cab1ae723975ec8a6b0a",
+      "bytes": 89102
     },
     {
       "path": "cards/previews/uid-002722-360.webp",
@@ -4156,6 +4196,36 @@
       "path": "cards/previews/uid-002725-720.webp",
       "hash": "39be17c47c9edaa5fbe104906fd29a03b78610f4334a5b84a5243b4f2cfce1a2",
       "bytes": 88994
+    },
+    {
+      "path": "cards/previews/uid-002727-360.webp",
+      "hash": "8df1b5cd7b8dbe971ca3452c82a743297bb92d76e01a3f5a8600cea8e2521a42",
+      "bytes": 61590
+    },
+    {
+      "path": "cards/previews/uid-002727-720.webp",
+      "hash": "b8738e9f000c7c77394ab6a8751dbb0e1ec3f5762143747e58f73cf2c1377f8d",
+      "bytes": 199652
+    },
+    {
+      "path": "cards/previews/uid-002728-360.webp",
+      "hash": "7bc6b57e4589be098a6b6b618ed3d645512143294eb1adc29f3b4eb0d0b9df68",
+      "bytes": 52056
+    },
+    {
+      "path": "cards/previews/uid-002728-720.webp",
+      "hash": "e2b1b8b07c38023c201b563722949133fb3f8402137ba590b8e823b2ad58e3cb",
+      "bytes": 143638
+    },
+    {
+      "path": "cards/previews/uid-002729-360.webp",
+      "hash": "d79a7abd2fceb64146142832dd4e7cee1b37f052676957f7413748514a8c0370",
+      "bytes": 57144
+    },
+    {
+      "path": "cards/previews/uid-002729-720.webp",
+      "hash": "991a36553d7dc48477c95cb94d848e356c3c5bf9eed9c68f9bff2db1492b0481",
+      "bytes": 180960
     },
     {
       "path": "cards/ref-liberation-war.webp",
@@ -4321,6 +4391,11 @@
       "path": "cards/uid-000332.webp",
       "hash": "690b71901441830af711b69cebc6a1ded906884f639863837aad15b9843337d3",
       "bytes": 2250188
+    },
+    {
+      "path": "cards/uid-000338.webp",
+      "hash": "b85b2f3a480b16ab435f1483a43d3d1c6cde0fe3ed2dc40ae05f2982e73d7c2a",
+      "bytes": 2176436
     },
     {
       "path": "cards/uid-000342.webp",
@@ -4688,6 +4763,11 @@
       "bytes": 2353230
     },
     {
+      "path": "cards/uid-001430.webp",
+      "hash": "9d6db6f75137deb5598f709f484acde05592cdc0172774937567d0aa6264ba3c",
+      "bytes": 3098670
+    },
+    {
       "path": "cards/uid-001446.webp",
       "hash": "4cd04faedca2d42bc5ad104892405c2a62dc2897f6a1c6eeb14bafaa6b50c650",
       "bytes": 2717774
@@ -4924,8 +5004,8 @@
     },
     {
       "path": "cards/uid-002025.webp",
-      "hash": "ea0efb85899b23100787fe41b513be8d46ba5ce7b5876f16519db1a2a64512b1",
-      "bytes": 2704052
+      "hash": "2789f5d44af410d0ffae9dc413d916c1973b07b4c79d0851cc1d14b56b31d330",
+      "bytes": 2708088
     },
     {
       "path": "cards/uid-002035.webp",
@@ -4971,6 +5051,11 @@
       "path": "cards/uid-002129.webp",
       "hash": "041177a9b79ddb841ca8ac5144f400533bb0e86a05cf29bcb12a4a23e53e654e",
       "bytes": 2623904
+    },
+    {
+      "path": "cards/uid-002131.webp",
+      "hash": "c478e23bbff009aa213de190ecbd18f73048c1e20fcccc4c87c24ebd0017a164",
+      "bytes": 2880780
     },
     {
       "path": "cards/uid-002137.webp",
@@ -5106,6 +5191,11 @@
       "path": "cards/uid-002482.webp",
       "hash": "92b5c4e01bd880724e8c8dcbc1f2151f348c9ff74019b9b3b6a66674df2286cd",
       "bytes": 2361200
+    },
+    {
+      "path": "cards/uid-002483.webp",
+      "hash": "1cf0a7c8a215b73881194aaaa813cdf9bcfa6bc046dcec96d9466b87b83c0c83",
+      "bytes": 2784792
     },
     {
       "path": "cards/uid-002486.webp",
@@ -5274,8 +5364,8 @@
     },
     {
       "path": "cards/uid-002721.webp",
-      "hash": "207e636da7e316919f5d199b4d53f6dc486fa5d6850e155de512709b8481ba8b",
-      "bytes": 1562840
+      "hash": "ba23aea4a29c91b8ee1bd3d1f9379199b7e4eda7b0d05e96eea6cc2fdbbc3389",
+      "bytes": 1563744
     },
     {
       "path": "cards/uid-002722.webp",
@@ -5298,9 +5388,24 @@
       "bytes": 1983322
     },
     {
+      "path": "cards/uid-002727.webp",
+      "hash": "650c3947684dbfbce617246a83d3fd398b66ce30a553695390b0fa5f548315f8",
+      "bytes": 2900836
+    },
+    {
+      "path": "cards/uid-002728.webp",
+      "hash": "5d22a4ae5f0c77e634e526101d1b06fc80dcee810371aeabca8c22361b4be6d3",
+      "bytes": 2463676
+    },
+    {
+      "path": "cards/uid-002729.webp",
+      "hash": "111d8310f44820a8e22a885d1bdc5e317cc4049acdbe0c7b2c17f6b11b149f34",
+      "bytes": 2672260
+    },
+    {
       "path": "data.js",
-      "hash": "6ebf42df7fc3301e91d1caed162619c69c2eab19b2768a286110f09affaaa5bf",
-      "bytes": 250853
+      "hash": "e4e299f021a99e81702ee2adb58f6a99245b5599e4b1990264721fea285e4ee8",
+      "bytes": 253493
     }
   ]
 }
