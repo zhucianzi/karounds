@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2e57df92c484ebd3393513c23562674d5a9dcdb4f364d0bcd60d90a4fff6cefa",
+  "version": "f4d685910ca9356409fb35a9508e59e474ef451eb805a699a337643afd0bbd50",
   "files": [
     {
       "path": "cards/card-001.webp",
@@ -3628,6 +3628,16 @@
       "bytes": 126726
     },
     {
+      "path": "cards/previews/uid-001676-360.webp",
+      "hash": "16542f7e96df998ee4545a408982d0b396751462d871f5e904cf64a5e8486181",
+      "bytes": 48474
+    },
+    {
+      "path": "cards/previews/uid-001676-720.webp",
+      "hash": "ecee9a1527494486823a780acd9fdc65fae0d4a8073923706aee6d5df923cd2f",
+      "bytes": 148726
+    },
+    {
       "path": "cards/previews/uid-001678-360.webp",
       "hash": "e34c1ea5dff438a6779900913fdf1efd913e995aaa1a982a2f8308479d43a8da",
       "bytes": 54778
@@ -5763,6 +5773,11 @@
       "bytes": 2445676
     },
     {
+      "path": "cards/uid-001676.webp",
+      "hash": "49986300fb3f9caddc1e29cf496bf5756f0d551cf5e2f22e81614d8b83417a75",
+      "bytes": 2525642
+    },
+    {
       "path": "cards/uid-001678.webp",
       "hash": "cbd5287098c38a6f40b0f1d0a7d1e4e73a5160b84e595b39286f4d1a4ddd1169",
       "bytes": 2765808
@@ -6394,8 +6409,8 @@
     },
     {
       "path": "data.js",
-      "hash": "64d53f290fed39cbf686db6c0a7f224ddc939f16820ec4c12ef9b459950d9077",
-      "bytes": 291271
+      "hash": "49a2ce479178ca8fdf702e4659111187ac1345e7f46f32623e5125505a1f7420",
+      "bytes": 291795
     }
   ]
 }
