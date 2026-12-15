@@ -41,6 +41,7 @@ const esc = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;
 function toast(text){$('toast').textContent=text;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,2600);}
 const selections = value => value ? value.split(',') : [];
 function filterCards(list, filters) {
+ const query = filters.query?.toLocaleLowerCase();
  const nations = selections(filters.nation);
  const costs = selections(filters.cost);
  const types = selections(filters.type);
@@ -53,7 +54,8 @@ function filterCards(list, filters) {
   (!rarities.length || rarities.includes(card.rarity)) &&
   (!roles.length || roles.includes(card.role)) &&
   (!filters.expansion || card.expansion === filters.expansion) &&
-  (!filters.query || card.name.toLocaleLowerCase().includes(filters.query.toLocaleLowerCase()))
+  (!query || card.name.toLocaleLowerCase().includes(query) ||
+   card.rules?.some(rule => rule.text.toLocaleLowerCase().includes(query)))
  );
 }
 function toggleFilter(key,value){const values=selections(state[key]);state[key]=values.includes(value)?values.filter(v=>v!==value).join(','):[...values,value].join(',');render();}
