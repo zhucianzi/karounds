@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "b18ac19c03221935008b3a379813d3c3530ff59b2b8e657ccf3dba0d564fdca3",
+  "version": "bb8d9de84adda80c7b2476c1e15a1d980a77467d53769877bb2ce164446d850d",
   "files": [
     {
       "path": "cards/card-001.webp",
@@ -5869,13 +5869,13 @@
     },
     {
       "path": "cards/previews/uid-002751-360.webp",
-      "hash": "87750c8c6121a608d810186aa6bb33c33219afdf8de67185c814b2b59a76359d",
-      "bytes": 36054
+      "hash": "091822438c5945e758cc3ef6ad3aa038ff0ee59d39e3b9162a2b042ae6beb443",
+      "bytes": 50264
     },
     {
       "path": "cards/previews/uid-002751-720.webp",
-      "hash": "d233bd89fb1321c36a69ab9da72ac67045acbe0293f6e985cb14ce2f35bc76cd",
-      "bytes": 126046
+      "hash": "edf7fe00280515880967578389670efa71fcd687af123e0fc4c5ffe09bf75825",
+      "bytes": 157568
     },
     {
       "path": "cards/previews/uid-002752-360.webp",
@@ -5996,6 +5996,16 @@
       "path": "cards/previews/uid-002764-720.webp",
       "hash": "2aac22b54b80e4532013257098e20f82b75fcf4d101c70c9bba7f401ed5876dd",
       "bytes": 166108
+    },
+    {
+      "path": "cards/previews/uid-002765-360.webp",
+      "hash": "6bda357c0fe747992db6eb887c7b6f1a16db2405ee09b7d938c5e3855770ff20",
+      "bytes": 44524
+    },
+    {
+      "path": "cards/previews/uid-002765-720.webp",
+      "hash": "32973177c1ad4d59fe13a7fd0c51dd2359fa4b649a726a38ea5fb45e570df9f7",
+      "bytes": 167972
     },
     {
       "path": "cards/ref-liberation-war.webp",
@@ -7994,8 +8004,8 @@
     },
     {
       "path": "cards/uid-002751.webp",
-      "hash": "97f6ea8cd7f3d464e7f206f64f29d00d13a61abeb66203c4fd3ceae839df4329",
-      "bytes": 2272070
+      "hash": "38fb5e4f5ba9b0f4bf719eb5657852df90ae0ee43ddac5e66deef648043ef89f",
+      "bytes": 2315460
     },
     {
       "path": "cards/uid-002752.webp",
@@ -8058,9 +8068,14 @@
       "bytes": 2517494
     },
     {
+      "path": "cards/uid-002765.webp",
+      "hash": "e49876e153739c6c554a2963dba102969bc498c85b5d9c62941b93e152679d7d",
+      "bytes": 3078158
+    },
+    {
       "path": "data.js",
-      "hash": "13afd90ad6b3dcdb74603b2077bed67e8eaf891489a1f8078a04bba0a2302495",
-      "bytes": 354060
+      "hash": "cdef714f0e094a9eace77820ee78f0ad4a8991c89d955d242bbeb0f2823d10c6",
+      "bytes": 354581
     }
   ]
 }
